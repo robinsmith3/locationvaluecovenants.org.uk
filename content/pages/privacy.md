@@ -7,7 +7,7 @@ intro: How technical and security information associated with this website is ha
 eyebrow: Legal information
 layout: standard
 ---
-**Last updated: 20 November 2026**
+**Last updated: 1 December 2026**
 
 ## 1. Who we are
 
@@ -59,7 +59,13 @@ We do not deliberately place advertising, behavioural-tracking or first-party an
 
 Cloudflare may use strictly necessary cookies or similar technical mechanisms when required to provide security, traffic management or challenge functionality. These mechanisms are used to protect and deliver the website rather than to build advertising profiles.
 
-If analytics, embedded third-party material or other non-essential technologies are introduced later, this notice and the website’s consent arrangements will be reviewed before they are enabled.
+**Cloudflare Web Analytics.** This website uses Cloudflare Web Analytics, a cookieless, privacy-focused service provided by Cloudflare, who already host and deliver the site. According to Cloudflare, the service does not use cookies or local storage to collect usage metrics, and does not fingerprint individuals via their IP address, User Agent string or any other data for the purpose of displaying analytics. Cloudflare also states that it does not track individual visitors across different websites.
+
+The service provides aggregate statistics used only to understand how the website is used. These include page views, referring sites, browser and device type, country, and page-performance timings. Cloudflare's documentation states that, although the analytics service may receive a visitor's IP address as part of ordinary HTTP request handling, it discards that address at the nearest data centre and does not store it in core databases or logs.
+
+**Lawful basis:** our legitimate interests in understanding how the website is used (Article 6(1)(f) UK GDPR).
+
+**Recipients:** Cloudflare processes this information as the provider of the analytics service and as the host of the website.
 
 ## 5. Why information is processed
 
@@ -68,14 +74,15 @@ Technical and security information is processed where necessary for our legitima
 - Publishing and delivering the website;
 - Maintaining its security and availability;
 - Preventing abuse and malicious traffic;
-- Diagnosing technical faults; and
+- Diagnosing technical faults;
+- Understanding how the website is used; and
 - Establishing, exercising or defending legal claims.
 
 We consider this limited processing proportionate because the website does not use the information for advertising or visitor profiling.
 
 ## 6. Cloudflare
 
-The website is hosted and delivered through Cloudflare. Cloudflare processes network and security information on our behalf to deliver pages, provide encryption, manage traffic and protect the website from attacks.
+The website is hosted and delivered through Cloudflare. Cloudflare processes network and security information on our behalf to deliver pages, provide encryption, manage traffic and protect the website from attacks. Cloudflare also provides the Web Analytics service described in section 4.
 
 Cloudflare operates a global network. Consequently, technical information may be processed outside the United Kingdom. Where required, such transfers are protected through appropriate contractual and legal safeguards.
 
